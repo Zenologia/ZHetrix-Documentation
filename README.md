@@ -1,5 +1,7 @@
 # ZHetrix for Discord server admins
 
+**The code is private.  This is just admin documentation.**
+
 ZHetrix brings your HetrixTools monitors into Discord. Each monitor gets a pinned UP/DOWN report. You choose which resource feeds to add, where each report appears, and who gets pinged when something needs attention. All setup for your Discord server happens under `/zhetrix`.
 
 **Contents**
