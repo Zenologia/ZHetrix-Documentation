@@ -115,3 +115,6 @@ For an oversized report, ZHetrix attaches the full text to the final post before
 | An alert post appears without a ping | Check the role for that monitor **and category**. A missing RAM reading uses **UNAVAILABLE**. A RAM threshold breach uses **RAM**. Check that ZHetrix can mention the selected role in that channel. |
 | The same monitor alerts in only one Discord server | Check each server’s feed, thresholds, roles, reminders, and polling intervals. Guilds using the same key and monitor share a reading when both are due. A brief outage can fall between a slower guild’s checks. Silent maintenance in HetrixTools suppresses monitor-specific notifications. |
 | A monitor is listed as paused | **Paused (plan limit)** retains the registration while the cap applies. On Free you can switch the active monitor with `/zhetrix select`. You can remove a plan-paused monitor while your key can still access it. **Paused (Hetrix access)** means the key lost access. Restore it within 24 hours to keep that monitor’s settings. |
+
+
+Do you need additional support?  [Join My Discord](https://discord.gg/RTr4XXJQqd) 
