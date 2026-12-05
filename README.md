@@ -2,6 +2,8 @@
 
 **The code is private.  This is just admin documentation.**
 
+[Install the discord bot](https://discord.com/oauth2/authorize?client_id=1574795379726225540)
+
 ZHetrix brings your HetrixTools monitors into Discord. Each monitor gets a pinned UP/DOWN report. You choose which resource feeds to add, where each report appears, and who gets pinged when something needs attention. All setup for your Discord server happens under `/zhetrix`.
 
 **Contents**
