@@ -14,6 +14,8 @@ ZHetrix brings your HetrixTools monitors into Discord. Each monitor gets a pinne
 
 [Alerts and role pings](#alerts-and-role-pings)
 
+[Pause alerts for maintenance](#pause-alerts-for-maintenance)
+
 [Plans and premium features](#plans-and-premium-features)
 
 [Move or remove a feed](#move-or-remove-a-feed)
@@ -71,6 +73,23 @@ The first fresh reading **above** 75% starts an alert in the Storage channel. A 
 
 Roles and reminders are independent for each monitor and category. Alerts still post when no role is configured. To receive role mentions, make the selected role mentionable or grant ZHetrix permission to mention all roles in the alert channel. To clear a role, rerun `/zhetrix role` with the same monitor and category and omit `role`. Omit `minutes` from `/zhetrix reminder` to turn repeats off. To remove a threshold, rerun `/zhetrix limit` with the same monitor and metric and omit `value`. For a network rule, keep its exact `adapter` in the command.
 
+## Pause alerts for maintenance
+
+Before restarting a machine, run `/zhetrix monitors` in the Discord server where you want to silence alerts. Copy the active monitor’s ID and use it in place of `<id>`. Anyone with **Manage Server** can pause alerts on any plan.
+
+| What you want | Command |
+| --- | --- |
+| Pause alerts for 30 minutes | `/zhetrix pause monitor:<id> duration:30m` |
+| Pause until you resume alerts yourself | `/zhetrix pause monitor:<id>` |
+| Check the pause and its end time | `/zhetrix settings monitor:<id>` |
+| Resume alerts now | `/zhetrix resume monitor:<id>` |
+
+Use a positive whole number followed by `m` for minutes, `h` for hours, or `d` for days. Running the pause command again replaces the previous deadline. For example, `duration:2h` gives you two hours from the time you run it. The pause survives a bot restart.
+
+The monitor keeps its slot and its pinned reports keep updating. Each feed shows the pause on its next update. During the pause, ZHetrix silences downtime, threshold, and reporting-unavailable notifications for this monitor in this Discord server. It also closes the monitor’s open incidents and suppresses reminders, escalations, and recovery pings. Other servers watching the same machine keep their own alerts.
+
+When the pause ends, each feed waits for a fresh HetrixTools reading taken after the pause ended. If the machine is still down, the UP/DOWN feed sends one new DOWN alert. If the machine went down and recovered entirely during maintenance, the feed stays quiet.
+
 ## Plans and premium features
 
 Run `/zhetrix plan` to see this server’s plan, active monitor count, and allowance. Free supports **one active monitor** with all five feeds, thresholds, pings, reminders, and recovery. Premium supports **10 active monitors** and adds the features below. A custom Premium allowance or Unrestricted access is also shown here when assigned. A Free server may see a purchase button if subscriptions are offered. Canceling renewal retains paid access through the end of the paid period.
@@ -120,3 +139,4 @@ For an oversized report, ZHetrix attaches the full text to the final post before
 
 
 Do you need additional support?  [Join My Discord](https://discord.gg/RTr4XXJQqd) 
+````
