@@ -92,7 +92,7 @@ When the pause ends, each feed waits for a fresh HetrixTools reading taken after
 
 ## Plans and premium features
 
-Run `/zhetrix plan` to see this server’s plan, active monitor count, and allowance. Free supports **one active monitor** with all five feeds, thresholds, pings, reminders, and recovery. Premium supports **10 active monitors** and adds the features below. A custom Premium allowance or Unrestricted access is also shown here when assigned. A Free server may see a purchase button if subscriptions are offered. Canceling renewal retains paid access through the end of the paid period.
+Run `/zhetrix plan` to see this server’s plan, active monitor count, and allowance. Free supports **one active monitor** with all five feeds, thresholds, pings, reminders, and recovery. Premium supports **10 active monitors** and adds the features below. A custom Premium allowance or Unrestricted access is also shown here when assigned. When subscriptions are offered, Free servers can select **View Premium** in `/zhetrix plan` to open the ZHetrix Premium listing in Discord’s store. Canceling renewal retains paid access through the end of the paid period.
 
 **Changing your active monitor on Free.** Run `/zhetrix select monitor:<id>`. Include `channel:#server-status` if adding a new monitor. Review the preview, then repeat the command with the same options and the displayed `confirmation`. Your choice survives a restart. When a plan limit drops, ZHetrix keeps the oldest eligible registrations active and pauses the excess with their settings intact. Raising the limit resumes eligible monitors in order. Removing and re-adding a monitor gives it a new registration time.
 
@@ -140,3 +140,4 @@ For an oversized report, ZHetrix attaches the full text to the final post before
 
 Do you need additional support?  [Join My Discord](https://discord.gg/RTr4XXJQqd) 
 ````
+~~~~~
